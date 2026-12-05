@@ -1,0 +1,82 @@
+{
+  "schema": "luminary-goes-cloud-shells/v2",
+  "provider": "NOAA GOES-19 ABI L2 CMIPF channel 13 plus ABI L2 ACHA cloud-top height",
+  "source_keys": [
+    "ABI-L2-CMIPF/2026/339/13/OR_ABI-L2-CMIPF-M6C13_G19_s20263391310217_e20263391319537_c20263391320001.nc",
+    "ABI-L2-CMIPF/2026/339/13/OR_ABI-L2-CMIPF-M6C13_G19_s20263391320217_e20263391329537_c20263391329591.nc"
+  ],
+  "cloud_top_height_source": "ABI-L2-ACHAF/2026/339/13/OR_ABI-L2-ACHAF-M6_G19_s20263391320217_e20263391329526_c20263391332166.nc",
+  "source_times_utc": [
+    "2026-12-05T13:10:21+00:00",
+    "2026-12-05T13:20:21+00:00"
+  ],
+  "camera": {
+    "latitude": 43.22205,
+    "longitude": -70.57435,
+    "bearing_deg": 250.0,
+    "horizon_y_px": 291,
+    "width": 1024,
+    "height": 600
+  },
+  "cloud_shells": [
+    {
+      "name": "low",
+      "height_range_m": [
+        0.0,
+        3250.0
+      ],
+      "projection_height_m": 2000.0,
+      "wind_scale": 1.0,
+      "wind_source": "GOES Derived Motion Winds (67 quality vectors)",
+      "wind_from_deg": 277.54,
+      "wind_knots": 39.22,
+      "height_source": "GOES ACHA measured cloud-top height"
+    },
+    {
+      "name": "mid",
+      "height_range_m": [
+        3250.0,
+        6500.0
+      ],
+      "projection_height_m": 5000.0,
+      "wind_scale": 1.0,
+      "wind_source": "GOES Derived Motion Winds (39 quality vectors)",
+      "wind_from_deg": 266.15,
+      "wind_knots": 43.83,
+      "height_source": "GOES ACHA measured cloud-top height"
+    },
+    {
+      "name": "high",
+      "height_range_m": [
+        6500.0,
+        21000.0
+      ],
+      "projection_height_m": 10000.0,
+      "wind_scale": 1.0,
+      "wind_source": "GOES Derived Motion Winds (358 quality vectors)",
+      "wind_from_deg": 248.49,
+      "wind_knots": 71.85,
+      "height_source": "GOES ACHA measured cloud-top height"
+    }
+  ],
+  "motion": {
+    "older_to_latest_px": [
+      0.0,
+      0.0
+    ],
+    "phase_correlation_confidence": 658.00226,
+    "loop_driver": "York wind advects the latest GOES cloud field between satellite refreshes",
+    "wind_from_deg": 350.0,
+    "wind_to_deg": 170.0,
+    "wind_knots": 21.7,
+    "loop_seconds": 120.0,
+    "frame_count": 12
+  },
+  "outputs": {
+    "older": "cloud-older.png",
+    "latest": "cloud-latest.png",
+    "combined_frames": "cloud-frame-000.png \u2026 cloud-frame-011.png",
+    "shell_frames": "cloud-{low,mid,high}-frame-000.png \u2026 frame-011.png"
+  },
+  "horizon_rule": "alpha is zero at and below y=284; satellite clouds cannot move the registered sea/sky horizon."
+}
