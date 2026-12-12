@@ -1,0 +1,48 @@
+{
+  "schema": "luminary-runtime-bundle/v1",
+  "bundle_id": "0de0c18632b84d03365f",
+  "updated_at": "2026-12-12T16:59:41.795084Z",
+  "camera": {
+    "width_px": 1024,
+    "height_px": 600,
+    "horizon_y_px": 291
+  },
+  "assets": {
+    "cloud_high": {
+      "path": "cloud-high-0de0c18632b84d03365f.bin",
+      "bytes": 595968,
+      "crc32": "8070bb46",
+      "sha256": "489505e6dc87b9450814de57c6b357a68329ef5b2f2fa2273bdb9c99c2c3399d"
+    },
+    "cloud_mid": {
+      "path": "cloud-mid-0de0c18632b84d03365f.bin",
+      "bytes": 595968,
+      "crc32": "c76bd327",
+      "sha256": "038bc4ce00ecfa7d2320fb2f13bc2a74c7dbd681f85e3745052483e0aaae8172"
+    },
+    "cloud_low": {
+      "path": "cloud-low-0de0c18632b84d03365f.bin",
+      "bytes": 595968,
+      "crc32": "148e7374",
+      "sha256": "d0250b02b9b27e04592ecc3f80d11f07dc2747926672768bc18159d661fce0c4"
+    },
+    "ocean_phase": {
+      "path": "ocean-phase-0de0c18632b84d03365f.bin",
+      "bytes": 460800,
+      "crc32": "fe5f7f31",
+      "sha256": "e666db82ddadab55e87b619f69e4e05350d9dd5f941936e16188bcbcb083aa8a"
+    },
+    "wave_cycle": {
+      "path": "wave-cycle-0de0c18632b84d03365f.bin",
+      "bytes": 7159550,
+      "crc32": "b14cf6da",
+      "sha256": "217938bf78557c0e876dfdeb470287eb34f787eaa1b0d3b31e50ca06510ca0f2"
+    },
+    "state": {
+      "path": "state-0de0c18632b84d03365f.json",
+      "bytes": 3327,
+      "crc32": "5e8cc9d6",
+      "sha256": "caddc26c17fab56ac27165bd48dfc37c2aed2b385b690360c53df934fe654c1b"
+    }
+  }
+}

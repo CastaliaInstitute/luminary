@@ -1,0 +1,55 @@
+{
+  "average_period_s": 6.6,
+  "background_loop": "day-few-energetic-sea-v1",
+  "degraded_sources": [],
+  "forecast_precipitation_probability": 2,
+  "forecast_summary": "Sunny",
+  "is_daytime": true,
+  "location": {
+    "latitude": 43.2206648,
+    "longitude": -70.5795506,
+    "name": "Cliff House Maine / Bald Head Cliff",
+    "timezone": "America/New_York"
+  },
+  "mean_wave_direction_deg": 95.0,
+  "observed_at": "2026-12-12T15:55:00+00:00",
+  "observed_at_utc": "2026-12-12T16:30:00Z",
+  "precipitation": "none",
+  "sky": "few",
+  "sources": {
+    "observation": "KPSM",
+    "tide_proxy": "8419317",
+    "wave_partition": "https://www.ndbc.noaa.gov/data/realtime2/44098.spec",
+    "wave_proxy": "44098"
+  },
+  "temperature_c": 7.4,
+  "tide": {
+    "next_event": "high",
+    "next_event_at": "2026-12-12T12:59:00-05:00",
+    "next_event_height_m": 2.777,
+    "phase": "flooding",
+    "previous_event": "low"
+  },
+  "updated_at": "2026-12-12T16:59:56.054492Z",
+  "visibility_m": 16090,
+  "wave_components": [
+    {
+      "direction_label": "E",
+      "height_m": 1.1,
+      "name": "swell",
+      "period_s": 10.5,
+      "wave_from_deg": 90.0
+    },
+    {
+      "direction_label": "E",
+      "height_m": 1.2,
+      "name": "wind_wave",
+      "period_s": 9.5,
+      "wave_from_deg": 90.0
+    }
+  ],
+  "wave_height_m": 1.7,
+  "wave_period_s": 11.0,
+  "wind_direction_deg": 300,
+  "wind_knots": 28.7
+}
