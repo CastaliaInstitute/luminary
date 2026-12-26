@@ -1,0 +1,125 @@
+{
+  "schema": "luminary-runtime-scene/v1",
+  "updated_at": "2026-12-26T12:59:34.737327Z",
+  "camera": {
+    "width_px": 1024,
+    "height_px": 600,
+    "horizon_y_px": 291,
+    "bearing_deg": 90.0,
+    "locked": true,
+    "vertical_motion": "forbidden"
+  },
+  "sky": {
+    "palette_rgb": [
+      145,
+      190,
+      220
+    ],
+    "observed_cloud_fraction": 0.0,
+    "visibility_confidence": 0.0,
+    "shells": [
+      {
+        "name": "low",
+        "height_range_m": [
+          0.0,
+          3250.0
+        ],
+        "projection_height_m": 2000.0,
+        "wind_from_deg": 269.64,
+        "wind_speed_mps": 13.7614,
+        "advection": {
+          "east_mps": 13.7611,
+          "north_mps": 0.0865
+        },
+        "wind_source": "GOES Derived Motion Winds (179 quality vectors)",
+        "texture": "cloud-low-latest.png"
+      },
+      {
+        "name": "mid",
+        "height_range_m": [
+          3250.0,
+          6500.0
+        ],
+        "projection_height_m": 5000.0,
+        "wind_from_deg": 269.03,
+        "wind_speed_mps": 30.4499,
+        "advection": {
+          "east_mps": 30.4456,
+          "north_mps": 0.5155
+        },
+        "wind_source": "GOES Derived Motion Winds (30 quality vectors)",
+        "texture": "cloud-mid-latest.png"
+      },
+      {
+        "name": "high",
+        "height_range_m": [
+          6500.0,
+          21000.0
+        ],
+        "projection_height_m": 10000.0,
+        "wind_from_deg": 269.29,
+        "wind_speed_mps": 38.5576,
+        "advection": {
+          "east_mps": 38.5546,
+          "north_mps": 0.4778
+        },
+        "wind_source": "GOES Derived Motion Winds (20 quality vectors)",
+        "texture": "cloud-high-latest.png"
+      }
+    ],
+    "advance": "continuous monotonic time; never reset at asset boundary",
+    "composite_order": [
+      "high",
+      "mid",
+      "low"
+    ]
+  },
+  "ocean": {
+    "significant_wave_height_m": 2.2,
+    "dominant_period_s": 13.0,
+    "dominant_wavelength_m": 263.771,
+    "wave_from_deg": 138.0,
+    "phase_velocity_mps": 20.29,
+    "components": [
+      {
+        "name": "swell",
+        "height_m": 1.2,
+        "period_s": 13.3,
+        "wavelength_m": 276.086,
+        "wave_from_deg": 135.0,
+        "source": "NDBC 44098 spectral partition observation"
+      },
+      {
+        "name": "wind_wave",
+        "height_m": 1.8,
+        "period_s": 5.9,
+        "wavelength_m": 54.331,
+        "wave_from_deg": 225.0,
+        "source": "NDBC 44098 spectral partition observation"
+      }
+    ],
+    "wind_from_deg": 220,
+    "wind_knots": 25.2,
+    "tide_phase": "flooding",
+    "shore_interaction": "registered water mask + signed shore distance; foam only on incoming faces",
+    "advance": "continuous spectral phase; no finite loop"
+  },
+  "sun": {
+    "altitude_deg": 6.0,
+    "azimuth_deg": 130.1,
+    "off_screen": true,
+    "state": "day",
+    "visual_phase": "golden_hour"
+  },
+  "moon": {
+    "altitude_deg": 14.4,
+    "azimuth_deg": 283.4,
+    "illumination": 0.917,
+    "visible": false
+  },
+  "sources": {
+    "conditions": "/home/runner/work/luminary/luminary/tmp/york-live/display-state.json",
+    "cloud_manifest": "/home/runner/work/luminary/luminary/tmp/york-live/goes-clouds/goes-cloud-plane.json",
+    "cloud_provider": "NOAA GOES-19 ABI L2 CMIPF channel 13 plus ABI L2 ACHA cloud-top height"
+  }
+}
